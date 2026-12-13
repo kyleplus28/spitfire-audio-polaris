@@ -66,3 +66,4 @@ Yes. Each instance holds its own patch, articulation and output routing, so you 
 Spitfire Audio and Polaris are trademarks of their respective owners. This page is an independent quick-start reference and is not affiliated with or endorsed by Spitfire Audio.
 
 <!-- m:993b09b14c -->
+
